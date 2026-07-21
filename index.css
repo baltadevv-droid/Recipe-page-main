@@ -1,0 +1,121 @@
+.body {
+  background-color: hsl(30, 50%, 87%);
+}
+@media (min-width: 768px) {
+  .conteiner {
+    padding: 3rem;
+  }
+}
+
+.img-container {
+  display: block;
+  max-width: 100%;
+
+  border-radius: 8px;
+}
+
+.conteiner {
+  max-width: 600px;
+  width: 100%;
+  margin: 10px auto;
+  background-color: white;
+  border-radius: 20px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.title {
+  color: hsl(30, 10%, 34%);
+  padding: 8px;
+  margin: 6px auto;
+  text-align: start;
+}
+
+.title-nutrition {
+  color: hsl(30, 10%, 34%);
+  padding: 8px;
+  margin: 6px auto;
+  font-size: 35px;
+  text-align: start;
+}
+
+.sub-title {
+  margin: 10px;
+  text-align: start;
+  padding-bottom: 20px;
+}
+
+.mini-card {
+  background-color: rgb(243, 246, 245);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.mini-title {
+  color: rgb(128, 29, 29);
+  margin: 0;
+  margin-left: 17px;
+  text-align: left;
+}
+
+.guide-preparation {
+  text-align: left;
+}
+
+.steps {
+  padding: 8px;
+}
+
+.guide-ingredients {
+  list-style-position: inherit;
+  padding-left: 20px;
+}
+
+.ingredients {
+  text-align: initial;
+
+  padding: 10px;
+  margin: 6px;
+}
+
+.divider {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  margin: 20px 0;
+  width: 100%;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  border-bottom: 1px solid #ccc;
+  padding: 15px;
+}
+
+.name {
+  color: hsl(15, 20%, 44%);
+  text-align: left;
+  font-weight: 600;
+  margin: 2px 30px;
+}
+
+.value {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  font-weight: 600;
+  color: hsl(14, 38%, 20%);
+}
+
+.instruccion {
+  text-align: start;
+}
+
+.instruccion-number {
+  padding: 8px;
+}
+
+.step-title {
+  color: hsl(16, 27%, 32%);
+  font-weight: bold;
+}
